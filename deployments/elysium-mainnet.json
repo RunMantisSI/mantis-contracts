@@ -1,0 +1,35 @@
+{
+  "authoritiesAtSettlement": {
+    "accountant": "0xfD0194e590693C788E9251D4f752DC32264075AA",
+    "administrator": "0xfD0194e590693C788E9251D4f752DC32264075AA",
+    "providerTreasury": "0xfD0194e590693C788E9251D4f752DC32264075AA"
+  },
+  "chainId": 99901,
+  "contracts": {
+    "claims": {
+      "address": "0x57Ce7b23c4E9c7e43237E0F90714579D7e743aD3"
+    },
+    "depositForwarderImplementation": {
+      "address": "0x000E54f814a4c22926b1f684Ff943215C03aca69"
+    },
+    "vault": {
+      "address": "0x9A08E11194e83a9e94a61DddB89727a3b030cFe8"
+    }
+  },
+  "creditAsset": {
+    "address": "0xb47c4C8F73F009CC0C0d3f92B388d13E293F0B65",
+    "decimals": 6,
+    "symbol": "USDC"
+  },
+  "feeCollection": {
+    "mode": "deployer_wallet",
+    "recipient": "0xfD0194e590693C788E9251D4f752DC32264075AA"
+  },
+  "settlementBlock": {
+    "hash": "0x3fee7ccf03afd594836715acb3fd5851ab93580e4d401cb4224854f5be796409",
+    "number": 15747191
+  },
+  "setupTransactions": {
+    "bindFeeSource": "0xf3a720e1975cc5c56dd7a8e289fe6cd88af9c4c6505f344fb17749a552d07a1c"
+  }
+}
